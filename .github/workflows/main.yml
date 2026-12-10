@@ -16,7 +16,7 @@ jobs:
           distribution: temurin
           java-version: '17'
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v5
+        uses: android-actions/setup-android@v4
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v5
         with:
